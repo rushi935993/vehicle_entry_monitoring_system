@@ -1,0 +1,9 @@
+datasets/
+venv/
+runs/
+plate_images/
+models/
+__pycache__/
+*.pt
+*.pth
+*.ipynb
